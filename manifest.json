@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "updated": "2026-12-30",
+  "note": "DUMMY TEST ENTRIES ONLY - replace with real collective slips/forms. Collective slips contain many employees' data; this repo is public, anyone with the link can download. Publish only what you accept being public.",
+  "slips": [
+    {
+      "id": "2026-12-rc0000-dummy",
+      "file": "slips/2026-12-RC0000-DUMMY.txt",
+      "year": 2026,
+      "month": 12,
+      "rc": "RC0000",
+      "labelUr": "نمونہ اجتماعی سلپ (ڈمی ٹیسٹ) — دسمبر 2026",
+      "sha256": "b873b0eae1f1a809c9f1ad31a7b386b67556a1204aadbfb8f2cd7556ce74fe60",
+      "size": 1311,
+      "added": "2026-12-30"
+    }
+  ],
+  "forms": [
+    {
+      "id": "sample-admin-form",
+      "file": "forms/sample-admin-form.docx",
+      "titleUr": "نمونہ فارم (ڈمی ٹیسٹ)",
+      "titleEn": "Sample Admin Form (Dummy Test)",
+      "categoryUr": "ایڈمن شامل کردہ",
+      "provenance": "ایڈمن شامل کردہ",
+      "version": 1,
+      "sha256": "fc35df0c45b1a90efecac4f7c4534f0ba6f59276c8c0fbb9dc537c6b8303a808",
+      "size": 1431,
+      "added": "2026-12-30"
+    }
+  ]
+}
