@@ -1,2 +1,20 @@
-# asad-mazari-app-backend
-Admin backend (collective slips + forms manifest) for ASAD MAZARI TEACHERS &amp; EMPLOYEES APP
+# ASAD MAZARI TEACHERS & EMPLOYEES APP — Admin Backend
+
+یہ ریپو ایپ کا ایڈمن بیک اینڈ ہے۔ ایڈمن یہاں اجتماعی سیلری سلپ یا نیا فارم شامل کرے تو ایپ میں «ایڈمن سلپس اور فارمز سنک کریں» دبانے سے صارفین کے فون میں آ جاتا ہے۔
+
+## انتباہ (پرائیویسی)
+یہ ریپو **پبلک** ہے۔ اجتماعی سلپ میں بہت سے ملازمین کا ڈیٹا ہوتا ہے اور لنک رکھنے والا کوئی بھی فائل ڈاؤن لوڈ کر سکتا ہے۔ صرف وہی فائل یہاں رکھیں جس کے پبلک ہونے پر آپ راضی ہوں۔
+
+## نئی اجتماعی سلپ شامل کرنا
+1. اجتماعی RC فائل (.txt) کو `slips/` فولڈر میں اپ لوڈ کریں، نام مثلاً `2027-01-RC6177.txt`
+2. فائل کا SHA-256 اور سائز معلوم کریں۔
+3. `manifest.json` کے `slips` میں نئی انٹری شامل کریں: id, file, year, month, rc, labelUr, sha256, size, added۔
+4. Commit کریں۔ صارف ایپ میں سنک دبائے گا، نئی سلپ خود آ جائے گی۔
+
+## نیا فارم شامل کرنا
+1. فارم فائل (PDF/DOCX/XLSX) کو `forms/` فولڈر میں اپ لوڈ کریں۔
+2. `manifest.json` کے `forms` میں انٹری شامل کریں: id, file, titleUr, titleEn, categoryUr, provenance, version, sha256, size, added۔
+3. فارم بدلنا ہو تو نئی فائل رکھ کر `version` بڑھا دیں اور sha256/size تازہ کر دیں — ایپ پرانا بدل دے گی۔
+4. Commit کریں۔
+
+موجودہ انٹریز صرف ڈمی ٹیسٹ ہیں۔
