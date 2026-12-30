@@ -1,0 +1,34 @@
+S#: 1   Pers #: 90000001   Month: December 2026   P Sec: 000
+RC0000 -SAMPLE SCHOOL (DUMMY TEST ONLY)
+Name:   SAMPLE EMPLOYEE ONE          NTN:
+SSE (English)                         GPF #: SAMPLE1
+CNIC No. 1111111111111
+16  Regular / Contract
+PAYS AND ALLOWANCES:
+0001-Basic Pay                        60,000.00
+1000-House Rent Allowance              5,000.00
+Gross Pay and Allowances              65,000.00
+DEDUCTIONS:
+3501-Benevolent Fund                   1,000.00
+Total Deductions                       1,000.00
+                                      64,000.00
+D.O.B      LFP Quota:
+01.01.1990   SAMPLE BANK
+10 Years 00 Months 001 Days       0000000001
+S#: 2   Pers #: 90000002   Month: December 2026   P Sec: 000
+RC0000 -SAMPLE SCHOOL (DUMMY TEST ONLY)
+Name:   SAMPLE EMPLOYEE TWO          NTN:
+EST                                    GPF #: SAMPLE2
+CNIC No. 2222222222222
+15  Regular / Contract
+PAYS AND ALLOWANCES:
+0001-Basic Pay                        50,000.00
+1000-House Rent Allowance              4,000.00
+Gross Pay and Allowances              54,000.00
+DEDUCTIONS:
+3501-Benevolent Fund                     800.00
+Total Deductions                         800.00
+                                      53,200.00
+D.O.B      LFP Quota:
+02.02.1992   SAMPLE BANK
+08 Years 00 Months 001 Days       0000000002
